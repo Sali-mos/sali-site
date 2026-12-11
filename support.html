@@ -4,120 +4,157 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Support — Salí</title>
-<meta name="description" content="Get help with Salí — contact support, report abuse, disclose a security issue, or delete your account.">
+<meta name="description" content="Support for Salí, the safety app made of the people you already know.">
+<meta name="theme-color" content="#160529">
+<link rel="icon" href="/sali-logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
 <style>
-:root{--bg:#080510;--white:#f1ecf9;--white-dim:rgba(241,236,249,.72);--white-faint:rgba(241,236,249,.45);
-  --purple:#a673ff;--purple-bright:#c9a6ff;--magenta:#c655e8;--line:rgba(241,236,249,.12);--line-soft:rgba(241,236,249,.07);
-  --surface:rgba(241,236,249,.04);--serif:"Fraunces",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;}
+:root{--night:#160529;--night-2:#28094C;--text:#FAF2FE;--soft:#BFAEDC;--softer:#AFA0CE;--star:#8B93C4;
+  --day:#FBFAFD;--ink:#2A2244;--ink-soft:#5E5876;--ink-faint:#9A94B0;--line:#E6E1EF;--primary-ink:hsl(263,55%,42%);
+  --font:"Quicksand",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--sans);color:var(--white);background:var(--bg);line-height:1.7;-webkit-font-smoothing:antialiased;}
-.backdrop{position:fixed;inset:0;z-index:-1;background:
-  radial-gradient(100% 60% at 50% -10%, rgba(166,115,255,.16), transparent 55%),
-  linear-gradient(180deg,#080510,#0e0a1a);}
-a{color:var(--purple-bright);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:760px;margin:0 auto;padding:0 26px}
-header.nav{border-bottom:1px solid var(--line-soft);position:sticky;top:0;backdrop-filter:blur(12px);
-  background:linear-gradient(180deg,rgba(8,5,16,.9),rgba(8,5,16,.5));z-index:5}
-.nav-inner{display:flex;align-items:center;justify-content:space-between;height:68px;max-width:760px;margin:0 auto;padding:0 26px}
-.logo{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-weight:600;font-size:1.3rem}
-.logo svg{width:28px;height:28px}
-.back{font-size:.92rem;color:var(--white-dim)}
-main{padding:60px 0 90px}
-.doc-tag{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--magenta);margin-bottom:14px}
-h1{font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1.05;letter-spacing:-.02em;margin-bottom:14px}
-.intro{color:var(--white-dim);font-size:1.05rem;margin:22px 0 10px}
-h2{font-family:var(--serif);font-weight:500;font-size:1.5rem;margin:46px 0 12px;letter-spacing:-.01em}
-p{color:var(--white-dim);margin-bottom:14px}
-ul,ol{color:var(--white-dim);margin:0 0 16px 22px}
-li{margin-bottom:8px}
-strong{color:var(--white)}
-.callout{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--magenta);border-radius:14px;padding:20px 22px;margin:24px 0}
-.callout p:last-child{margin-bottom:0}
-.cards{display:grid;gap:14px;margin:24px 0}
-.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
-.card h3{font-weight:600;font-size:1.02rem;margin-bottom:4px}
-.card p{margin-bottom:6px;font-size:.94rem}
-.card .sla{color:var(--white-faint);font-size:.84rem}
-footer{border-top:1px solid var(--line-soft);padding:36px 0;color:var(--white-faint);font-size:.86rem}
-footer a{color:var(--white-dim)}
+body{font-family:var(--font);background:var(--day);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--primary-ink);font-weight:600}
+.top{background:var(--night);color:var(--text)}
+.bar{max-width:820px;margin:0 auto;padding:0 22px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:var(--text);text-decoration:none}
+.mark{display:block;width:32px;height:32px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px hsla(0,0%,100%,.14)}
+.mark img{width:100%;height:100%;object-fit:cover;display:block}
+.lang-toggle{display:flex;border:1px solid rgba(250,242,254,.2);border-radius:999px;overflow:hidden}
+.lang-toggle button{background:none;border:0;color:var(--soft);padding:6px 12px;cursor:pointer;font-family:var(--font);font-weight:700;font-size:.78rem}
+.lang-toggle button.active{background:var(--text);color:var(--night)}
+.tabs{max-width:820px;margin:0 auto;padding:0 22px;display:flex;gap:22px;overflow-x:auto}
+.tabs a{color:var(--soft);text-decoration:none;font-size:.9rem;font-weight:700;padding:12px 0 14px;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-current]{color:var(--text);border-color:var(--text)}
+.hero{background:var(--night-2);color:var(--text);margin:0 -22px;padding:38px 22px 34px;border-radius:0 0 28px 28px}
+.hero h1{font-size:clamp(1.9rem,4.5vw,2.5rem);line-height:1.15;font-weight:700}
+.hero .sub{color:var(--soft);margin-top:6px;font-size:1.05rem}
+.hero .src{color:var(--softer);margin-top:10px;font-size:.85rem}
+main{max-width:820px;margin:0 auto;padding:0 22px 60px}
+.doc{padding-top:30px}
+.doc>p,.doc section p,.doc li{font-size:.97rem;color:var(--ink-soft)}
+.doc strong{color:var(--ink)}
+.doc>*+*{margin-top:16px}
+.doc section{margin-top:34px}
+.doc h2{font-size:1.18rem;font-weight:700;color:var(--ink);margin-bottom:10px}
+.doc section p+p,.doc section p+ul,.doc section ul+p,.doc section div+p{margin-top:10px}
+.doc ul{padding-left:20px}
+.doc li+li{margin-top:6px}
+.box{background:hsla(263,55%,42%,.06);border:1px solid hsla(263,55%,42%,.18);border-radius:16px;padding:14px 18px}
+.box p{font-size:.9rem}
+.doc>.box:not(.warn) p:first-child{color:var(--primary-ink);font-weight:700}
+.box p+p{margin-top:4px}
+.box.warn{background:#fff;border-color:var(--line)}
+.lead{font-size:1.05rem!important;color:var(--ink)!important}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.contact>a{font-size:1rem}
+.contact p{font-size:.9rem!important;margin-top:4px}
+.contact .sla{color:var(--primary-ink)!important;font-weight:600}
+footer{background:var(--night);color:var(--softer);font-size:.85rem}
+.foot{max-width:820px;margin:0 auto;padding:30px 22px 34px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:18px}
+.foot nav a{color:var(--soft);text-decoration:none}
+.foot nav a:hover{color:var(--text)}
+.foot p+p{margin-top:2px}
+.foot .copy{margin-top:14px}
+@media(max-width:640px){.contacts{grid-template-columns:1fr}.bar .back{display:none}}
 </style>
 </head>
 <body>
-<div class="backdrop"></div>
-<header class="nav">
-  <div class="nav-inner">
-    <a href="/" class="logo"><svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="18" stroke="#a673ff" stroke-width="1.4" opacity=".35"/><circle cx="20" cy="20" r="11" stroke="#c655e8" stroke-width="1.6" opacity=".6"/><circle cx="20" cy="20" r="4.5" fill="#a673ff"/></svg>Salí</a>
-    <a href="/" class="back">← Back to home</a>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="/"><span class="mark"><img src="/sali-logo.jpg" alt="" width="32" height="32"></span>Salí</a>
+    <div class="lang-toggle" role="group" aria-label="Language"><button data-lang="en" class="active">EN</button><button data-lang="es">ES</button></div>
   </div>
+  <nav class="tabs" data-ui="nav"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/support" aria-current="page">Support</a></nav>
 </header>
-
 <main>
-<div class="wrap">
-  <p class="doc-tag">Support</p>
-  <h1>Get help with Salí</h1>
-
-  <p class="intro">A real person reads every message. Pick the address that matches what you need — it helps us get to the urgent ones first.</p>
-
-  <div class="callout">
-    <p><strong>Salí is not an emergency service.</strong> It alerts the people you choose, and does not contact police, fire, or medical responders. <strong>If you are in danger right now, call your local emergency number (such as 911) first.</strong></p>
-  </div>
-
-  <h2>Contact us</h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3><a href="mailto:support@salicircles.com">support@salicircles.com</a></h3>
-      <p>Bugs, questions, feedback, accessibility, and anything that doesn't fit below.</p>
-    </div>
-    <div class="card">
-      <h3><a href="mailto:abuse@salicircles.com">abuse@salicircles.com</a></h3>
-      <p>Harassment, stalking, threats, impersonation, or someone misusing Salí against another person.</p>
-      <p class="sla">We review and act on abuse reports within 24 hours.</p>
-    </div>
-    <div class="card">
-      <h3><a href="mailto:security@salicircles.com">security@salicircles.com</a></h3>
-      <p>Vulnerability disclosure. Please include steps to reproduce, and give us a chance to fix it before publishing.</p>
-      <p class="sla">We acknowledge security reports within 72 hours.</p>
-    </div>
-    <div class="card">
-      <h3><a href="mailto:privacy@salicircles.com">privacy@salicircles.com</a></h3>
-      <p>Access, correction, deletion, portability, and withdrawing consent.</p>
-      <p class="sla">We respond to privacy requests within 30 days.</p>
-    </div>
-    <div class="card">
-      <h3><a href="mailto:legal@salicircles.com">legal@salicircles.com</a></h3>
-      <p>Terms of Service questions, law enforcement requests, and formal notices.</p>
-    </div>
-  </div>
-
-  <h2>Reporting someone from inside the app</h2>
-  <p>You don't have to email us to report abuse — every user, message, and status can be reported directly in Salí, and reports go straight to our moderation queue.</p>
-  <p>You can also <strong>block</strong> anyone at any time. Blocking is mutual and immediate: you disappear from each other's search results, Circles, chats, and alerts.</p>
-
-  <h2>Deleting your account</h2>
-  <p>You can delete your account yourself, in the app, without emailing anyone:</p>
-  <ol>
-    <li>Open <strong>Settings</strong></li>
-    <li>Scroll to <strong>Delete Account</strong></li>
-    <li>Confirm</li>
-  </ol>
-  <p>This removes your profile, messages, locations, and uploaded files. If you can't reach your account, email <a href="mailto:privacy@salicircles.com?subject=%5BPRIVACY%20REQUEST%5D%20Account%20deletion%20request">privacy@salicircles.com</a> and we'll handle it for you.</p>
-
-  <h2>Common questions</h2>
-  <p><strong>Who can see my location?</strong> Only the members of Circles you've joined or created, and only while you're sharing. You can stop at any time in Settings.</p>
-  <p><strong>Does Salí track me in the background?</strong> Only if you grant background location permission. We show you a full-screen explanation before asking, you can decline without losing the rest of the app, and you can turn it off later in Settings → Background location.</p>
-  <p><strong>Do I need to be 18?</strong> Yes. Salí is for adults only and asks for your date of birth at sign-up.</p>
-  <p><strong>Is my data sold?</strong> No — not to advertisers, not to data brokers, not to anyone. See the <a href="/privacy">Privacy Policy</a>.</p>
-</div>
+<article data-lang="en" lang="en">
+<div class="hero"><h1>Support</h1><p class="sub">Get help with Salí</p></div>
+<div class="doc">
+<p class="lead">A real person reads every message. Pick the address that matches what you need — it helps us get to the urgent ones first.</p>
+<div class="box warn"><p><strong>Salí is not an emergency service.</strong> It alerts the people you choose; it does not contact police, fire or medical responders. In an emergency dial 911, or call/text 988 for crisis support.</p></div>
+<section><h2>Contact us</h2>
+<div class="contacts">
+<div class="contact"><a href="mailto:support@salicircles.com">support@salicircles.com</a><p>Bugs, questions, feedback, accessibility, and anything that doesn't fit below.</p></div>
+<div class="contact"><a href="mailto:abuse@salicircles.com">abuse@salicircles.com</a><p>Harassment, stalking, threats, impersonation, or someone misusing Salí against another person.</p><p class="sla">We review and act on abuse reports within 24 hours.</p></div>
+<div class="contact"><a href="mailto:security@salicircles.com">security@salicircles.com</a><p>Vulnerability disclosure. Please include steps to reproduce, and give us a chance to fix it before publishing.</p><p class="sla">We acknowledge security reports within 72 hours.</p></div>
+<div class="contact"><a href="mailto:privacy@salicircles.com">privacy@salicircles.com</a><p>Access, correction, deletion, portability, and withdrawing consent.</p><p class="sla">We respond to privacy requests within 30 days.</p></div>
+<div class="contact"><a href="mailto:legal@salicircles.com">legal@salicircles.com</a><p>Terms of Service questions, law enforcement requests, and formal notices.</p></div>
+</div></section>
+<section><h2>Reporting someone from inside the app</h2>
+<p>You don't have to email us. Tap the person on your Friends list, or tap their name in a circle, and choose <strong>Report or request ban</strong>. Messages and statuses can be reported too, and reports go straight to our team. The person you report is never told who reported them.</p></section>
+<section><h2>Blocking someone</h2>
+<p>Choose <strong>Block</strong> in the same place. You disappear from each other everywhere in Salí, and your friendship is removed. By default you'll still see their SOS alerts so you can help in a real emergency; you can mute those too. To undo it, go to <strong>Settings → Privacy → Blocked Users</strong>.</p></section>
+<section><h2>Deleting your account</h2>
+<p>You can delete your account yourself, in the app, without emailing anyone: open <strong>Settings</strong>, scroll to <strong>Delete Account</strong>, and confirm.</p>
+<p>This removes your profile, messages, locations and uploaded files. A silent-alert record already shared with your circles stays with them until it's deleted 14 days later. If you can't reach your account, email <a href="mailto:privacy@salicircles.com">privacy@salicircles.com</a> and we'll handle it for you.</p></section>
+<section><h2>Common questions</h2>
+<p><strong>Where can I get Salí?</strong> On Android, from <a href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener">Google Play</a>. On an iPhone or a computer, use it in your browser at <a href="https://app.salicircles.com">app.salicircles.com</a> while the iPhone app is on its way.</p>
+<p><strong>Who can see my location?</strong> Only the people in circles you've joined or created. <strong>Settings → Location &amp; Map → Who sees my location</strong> lists them all. Turning sharing off asks for your safety PIN; the one exception is a silent alert you start with your second PIN.</p>
+<p><strong>Does Salí track me in the background?</strong> Only if you allow background location. Salí explains why before asking, you can say no and still use the rest of the app, and you can turn it off later in <strong>Settings → Background Location</strong>.</p>
+<p><strong>Do I need to be 18?</strong> Yes. Salí is for adults and asks for your date of birth once when you sign up.</p>
+<p><strong>Is my data sold?</strong> No — not to advertisers, not to data brokers, not to anyone. See the <a href="/privacy">Privacy Policy</a>.</p></section></div>
+</article>
+<article data-lang="es" lang="es" hidden>
+<div class="hero"><h1>Ayuda</h1><p class="sub">Obtén ayuda con Salí</p></div>
+<div class="doc">
+<p class="lead">Una persona real lee cada mensaje. Elige la dirección que corresponde a lo que necesitas — así llegamos primero a lo urgente.</p>
+<div class="box warn"><p><strong>Salí no es un servicio de emergencia.</strong> Avisa a las personas que tú eliges; no contacta a la policía, los bomberos ni los servicios médicos. En una emergencia marca al 911, o llama/envía un mensaje al 988.</p></div>
+<section><h2>Contáctanos</h2>
+<div class="contacts">
+<div class="contact"><a href="mailto:support@salicircles.com">support@salicircles.com</a><p>Errores, preguntas, comentarios, accesibilidad y todo lo que no encaje abajo.</p></div>
+<div class="contact"><a href="mailto:abuse@salicircles.com">abuse@salicircles.com</a><p>Acoso, acecho, amenazas, suplantación de identidad, o alguien que usa Salí en contra de otra persona.</p><p class="sla">Revisamos y actuamos sobre los reportes de abuso en un plazo de 24 horas.</p></div>
+<div class="contact"><a href="mailto:security@salicircles.com">security@salicircles.com</a><p>Reporte de vulnerabilidades. Incluye los pasos para reproducirla y danos la oportunidad de corregirla antes de publicarla.</p><p class="sla">Confirmamos los reportes de seguridad en un plazo de 72 horas.</p></div>
+<div class="contact"><a href="mailto:privacy@salicircles.com">privacy@salicircles.com</a><p>Acceso, corrección, eliminación y portabilidad de tus datos, y retiro del consentimiento.</p><p class="sla">Respondemos las solicitudes de privacidad en un plazo de 30 días.</p></div>
+<div class="contact"><a href="mailto:legal@salicircles.com">legal@salicircles.com</a><p>Preguntas sobre los Términos de servicio, solicitudes de las autoridades y avisos formales.</p></div>
+</div></section>
+<section><h2>Reportar a alguien desde la app</h2>
+<p>No tienes que escribirnos. Toca a la persona en tu lista de Amigos, o toca su nombre en un círculo, y elige <strong>Reportar o pedir expulsión</strong>. También puedes reportar mensajes y estados, y los reportes llegan directo a nuestro equipo. La persona reportada nunca sabe quién la reportó.</p></section>
+<section><h2>Bloquear a alguien</h2>
+<p>Elige <strong>Bloquear</strong> en el mismo lugar. Desaparecen el uno para el otro en todo Salí y se elimina su amistad. Por defecto seguirás viendo sus alertas SOS para que puedas ayudar en una emergencia real; también puedes silenciarlas. Para deshacerlo, ve a <strong>Configuración → Privacidad → Usuarios bloqueados</strong>.</p></section>
+<section><h2>Eliminar tu cuenta</h2>
+<p>Puedes eliminar tu cuenta tú mismo/a, en la app, sin escribirle a nadie: abre <strong>Configuración</strong>, baja hasta <strong>Eliminar cuenta</strong> y confirma.</p>
+<p>Esto elimina tu perfil, tus mensajes, tus ubicaciones y tus archivos. Un registro de alerta silenciosa que ya se compartió con tus círculos se queda con ellos hasta que se elimina 14 días después. Si no puedes entrar a tu cuenta, escribe a <a href="mailto:privacy@salicircles.com">privacy@salicircles.com</a> y lo hacemos por ti.</p></section>
+<section><h2>Preguntas frecuentes</h2>
+<p><strong>¿Dónde consigo Salí?</strong> En Android, en <a href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener">Google Play</a>. En un iPhone o una computadora, úsala en tu navegador en <a href="https://app.salicircles.com">app.salicircles.com</a> mientras llega la app para iPhone.</p>
+<p><strong>¿Quién puede ver mi ubicación?</strong> Solo las personas de los círculos a los que te uniste o que creaste. <strong>Configuración → Ubicación y mapa → Quién ve mi ubicación</strong> las muestra a todas. Apagar la ubicación pide tu PIN de seguridad; la única excepción es una alerta silenciosa que inicias con tu segundo PIN.</p>
+<p><strong>¿Salí me rastrea en segundo plano?</strong> Solo si permites la ubicación en segundo plano. Salí te explica por qué antes de pedirla, puedes decir que no y seguir usando el resto de la app, y puedes apagarla después en <strong>Configuración → Ubicación en segundo plano</strong>.</p>
+<p><strong>¿Tengo que tener 18 años?</strong> Sí. Salí es para adultos y te pide tu fecha de nacimiento una sola vez al registrarte.</p>
+<p><strong>¿Venden mis datos?</strong> No — ni a anunciantes, ni a corredores de datos, ni a nadie. Consulta la <a href="/privacy">Política de privacidad</a>.</p></section></div>
+</article>
 </main>
-
 <footer>
-  <div class="wrap">© <span id="y"></span> Salí Circles · <a href="/">Home</a> · <a href="/privacy">Privacy Policy</a> · <a href="/terms">Terms of Service</a></div>
+  <div class="foot">
+    <nav data-ui="footnav"><a href="/" data-ui-k="home">Home</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/support" aria-current="page">Support</a><a href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener">Google Play</a><a href="https://app.salicircles.com" data-ui-k="web">Web app</a></nav>
+    <p>Salí is not an emergency service. In an emergency dial 911, or call/text 988 for crisis support.</p>
+    <p>Salí no es un servicio de emergencia. En una emergencia marca al 911, o llama/envía un mensaje al 988.</p>
+    <p class="copy">© <span id="y"></span> Salí Circles. <span data-ui-k="rights">All rights reserved.</span></p>
+  </div>
 </footer>
-<script>document.getElementById("y").textContent=new Date().getFullYear();</script>
+<script>
+const UI={"en":{"home":"Home","privacy":"Privacy Policy","terms":"Terms of Service","support":"Support","back":"← Back to home","rights":"All rights reserved.","web":"Web app","source":"This is the same text you'll find in the Salí app."},"es":{"home":"Inicio","privacy":"Política de privacidad","terms":"Términos de servicio","support":"Ayuda","back":"← Volver al inicio","rights":"Todos los derechos reservados.","web":"App web","source":"Es el mismo texto que encontrarás en la app Salí."}};
+const TITLES={"en":"Support","es":"Ayuda"};
+const NAVS={en:"<a href=\"/privacy\">Privacy Policy</a><a href=\"/terms\">Terms of Service</a><a href=\"/support\" aria-current=\"page\">Support</a>",es:"<a href=\"/privacy\">Política de privacidad</a><a href=\"/terms\">Términos de servicio</a><a href=\"/support\" aria-current=\"page\">Ayuda</a>"};
+function setLang(l){
+  if(!UI[l])return;document.documentElement.lang=l;
+  document.querySelectorAll("article[data-lang]").forEach(a=>a.hidden=a.dataset.lang!==l);
+  document.querySelectorAll(".lang-toggle button").forEach(b=>b.classList.toggle("active",b.dataset.lang===l));
+  document.querySelector('[data-ui="nav"]').innerHTML=NAVS[l];
+  const fn=document.querySelector('[data-ui="footnav"]');
+  fn.querySelectorAll('a[href^="/"]:not([data-ui-k])').forEach(a=>a.remove());
+  fn.querySelector('[data-ui-k="home"]').insertAdjacentHTML("afterend",NAVS[l]);
+  document.querySelectorAll("[data-ui-k]").forEach(e=>{const k=e.dataset.uiK;if(UI[l][k])e.textContent=UI[l][k];});
+  document.title=TITLES[l]+" — Salí";
+  try{localStorage.setItem("sali_site_lang",l);}catch(e){}
+}
+document.querySelectorAll(".lang-toggle button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+document.getElementById("y").textContent=new Date().getFullYear();
+(function(){let l="en";try{const s=localStorage.getItem("sali_site_lang");if(s&&UI[s])l=s;else if(/^es\b/i.test(navigator.language||""))l="es";}catch(e){}setLang(l);})();
+</script>
 </body>
 </html>
