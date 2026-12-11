@@ -88,6 +88,13 @@ header.nav{position:sticky;top:0;z-index:60;backdrop-filter:blur(14px);-webkit-b
 .btn-ink{background:var(--ink);color:#fff;box-shadow:0 6px 18px rgba(42,34,68,.28)}
 .btn-ink:hover{transform:translateY(-2px)}
 .btn-sm{height:40px;padding:0 18px;font-size:.88rem}
+/* Official Google Play badge (unaltered PNGs from Google, en + es). The two
+   files carry different transparent padding, so each language gets its own
+   height to make the visible badge the same size as the buttons beside it. */
+.play-badge{display:inline-flex;align-items:center;justify-content:center;height:50px;overflow:visible;transition:transform .18s ease}
+.play-badge:hover{transform:translateY(-2px)}
+.play-badge img{height:74px;width:auto}
+html[lang="es"] .play-badge img{height:65px}
 .btn-sub{display:flex;flex-direction:column;align-items:flex-start;line-height:1.1}
 .btn-sub small{font-size:.66rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;opacity:.7}
 
@@ -211,6 +218,7 @@ footer{border-top:1px solid rgba(250,242,254,.08);padding:52px 0 36px;background
 .foot-col a:hover{color:var(--text)}
 .foot-legal{margin-top:40px;padding-top:22px;border-top:1px solid rgba(250,242,254,.08);font-size:.8rem;color:var(--softer)}
 .foot-legal p+p{margin-top:2px}
+.foot-legal .tm{margin-top:10px;opacity:.8}
 .foot-bottom{margin-top:16px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:.82rem;color:var(--softer)}
 
 .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
@@ -236,6 +244,7 @@ footer{border-top:1px solid rgba(250,242,254,.08);padding:52px 0 36px;background
   .story,.features{grid-template-columns:1fr}
   .nav-right .btn{display:none}
   .cta-row .btn{width:100%}
+  .cta-row{flex-direction:column;align-items:center}
   .foot-cols{gap:34px}
 }
 </style>
@@ -286,10 +295,7 @@ footer{border-top:1px solid rgba(250,242,254,.08);padding:52px 0 36px;background
       <h1 class="reveal" data-i18n-html="hero_title">Out late? <em>Never alone.</em></h1>
       <p class="hero-sub reveal" data-i18n="hero_sub">A safety net made of the people you already know. Your people know where you are, when you're safe, and when to check in.</p>
       <div class="cta-row reveal">
-        <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
-          <span data-i18n="btn_play">Get it on Google Play</span>
-        </a>
+        <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener"><img data-badge src="/badges/google-play-en.png" alt="Get it on Google Play" data-i18n-alt="btn_play" width="646" height="250"></a>
         <a class="btn btn-outline" href="https://app.salicircles.com" data-i18n="btn_web">Use it in your browser</a>
       </div>
       <p class="iphone-note reveal"><span data-i18n="hero_iphone">On iPhone? The app is on its way.</span> <a href="#get" data-i18n="hero_iphone_link">Get notified</a></p>
@@ -393,10 +399,7 @@ footer{border-top:1px solid rgba(250,242,254,.08);padding:52px 0 36px;background
     <h2 class="reveal" data-i18n-html="get_title">Get <em>Salí</em></h2>
     <p class="lede reveal" style="margin:0 auto" data-i18n="get_lede">On Android, install it from Google Play. On a computer or an iPhone, use it in your browser with the same account.</p>
     <div class="cta-row reveal">
-      <a class="btn btn-light" href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M11 18.5h2"/></svg>
-        <span data-i18n="btn_play">Get it on Google Play</span>
-      </a>
+      <a class="play-badge" href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener"><img data-badge src="/badges/google-play-en.png" alt="Get it on Google Play" data-i18n-alt="btn_play" width="646" height="250"></a>
       <a class="btn btn-outline" href="https://app.salicircles.com" data-i18n="btn_web">Use it in your browser</a>
     </div>
 
@@ -468,6 +471,7 @@ footer{border-top:1px solid rgba(250,242,254,.08);padding:52px 0 36px;background
     <div class="foot-legal">
       <p>Salí is not an emergency service. In an emergency dial 911, or call/text 988 for crisis support.</p>
       <p>Salí no es un servicio de emergencia. En una emergencia marca al 911, o llama/envía un mensaje al 988.</p>
+      <p class="tm" data-i18n="foot_tm">Google Play and the Google Play logo are trademarks of Google LLC.</p>
     </div>
     <div class="foot-bottom">
       <span>© <span id="year"></span> Salí Circles. <span data-i18n="foot_rights">All rights reserved.</span></span>
@@ -544,6 +548,7 @@ const I18N = {
     foot_tag:"A safety net made of the people you already know.",
     foot_product:"Product",foot_web:"Web app",foot_legal:"Legal",foot_contact:"Contact",
     foot_privacy:"Privacy Policy",foot_terms:"Terms of Service",foot_support:"Support",
+    foot_tm:"Google Play and the Google Play logo are trademarks of Google LLC.",
     foot_rights:"All rights reserved.",foot_made:"Hecho con cariño · Made with care"
   },
   es:{
@@ -604,6 +609,7 @@ const I18N = {
     foot_tag:"Una red de protección hecha de la gente que ya conoces.",
     foot_product:"Producto",foot_web:"App web",foot_legal:"Legal",foot_contact:"Contacto",
     foot_privacy:"Política de Privacidad",foot_terms:"Términos del Servicio",foot_support:"Ayuda",
+    foot_tm:"Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
     foot_rights:"Todos los derechos reservados.",foot_made:"Hecho con cariño · Made with care"
   }
 };
@@ -613,6 +619,8 @@ function setLang(lang){
   document.querySelectorAll("[data-i18n]").forEach(el=>{const k=el.getAttribute("data-i18n");if(d[k]!=null)el.textContent=d[k];});
   document.querySelectorAll("[data-i18n-html]").forEach(el=>{const k=el.getAttribute("data-i18n-html");if(d[k]!=null)el.innerHTML=d[k];});
   document.querySelectorAll("[data-i18n-ph]").forEach(el=>{const k=el.getAttribute("data-i18n-ph");if(d[k]!=null)el.placeholder=d[k];});
+  document.querySelectorAll("[data-i18n-alt]").forEach(el=>{const k=el.getAttribute("data-i18n-alt");if(d[k]!=null)el.alt=d[k];});
+  document.querySelectorAll("img[data-badge]").forEach(el=>{el.src="/badges/google-play-"+lang+".png";});
   document.querySelectorAll("[data-i18n-aria]").forEach(el=>{const k=el.getAttribute("data-i18n-aria");if(d[k]!=null)el.setAttribute("aria-label",d[k]);});
   document.querySelectorAll(".lang-toggle button").forEach(b=>b.classList.toggle("active",b.dataset.lang===lang));
   try{localStorage.setItem("sali_site_lang",lang);}catch(e){}
