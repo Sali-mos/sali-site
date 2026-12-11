@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Security Policy — Salí</title>
+<meta name="description" content="Security Policy for Salí, the safety app made of the people you already know.">
+<meta name="theme-color" content="#160529">
+<link rel="icon" href="/sali-logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Body text is copied from the Salí app (sali-app src/pages/SecurityPolicy.jsx + legal/SecurityPolicyEs.jsx).
+     Change it in the app first, then copy it here, so the two never disagree. -->
+<style>
+:root{--night:#160529;--night-2:#28094C;--text:#FAF2FE;--soft:#BFAEDC;--softer:#AFA0CE;--star:#8B93C4;
+  --day:#FBFAFD;--ink:#2A2244;--ink-soft:#5E5876;--ink-faint:#9A94B0;--line:#E6E1EF;--primary-ink:hsl(263,55%,42%);
+  --font:"Quicksand",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--day);color:var(--ink);line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--primary-ink);font-weight:600}
+.top{background:var(--night);color:var(--text)}
+.bar{max-width:820px;margin:0 auto;padding:0 22px;height:64px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.2rem;color:var(--text);text-decoration:none}
+.mark{display:block;width:32px;height:32px;border-radius:50%;overflow:hidden;box-shadow:0 0 0 1px hsla(0,0%,100%,.14)}
+.mark img{width:100%;height:100%;object-fit:cover;display:block}
+.lang-toggle{display:flex;border:1px solid rgba(250,242,254,.2);border-radius:999px;overflow:hidden}
+.lang-toggle button{background:none;border:0;color:var(--soft);padding:6px 12px;cursor:pointer;font-family:var(--font);font-weight:700;font-size:.78rem}
+.lang-toggle button.active{background:var(--text);color:var(--night)}
+.tabs{max-width:820px;margin:0 auto;padding:0 22px;display:flex;flex-wrap:wrap;column-gap:22px}
+.tabs a{color:var(--soft);text-decoration:none;font-size:.9rem;font-weight:700;padding:12px 0 14px;border-bottom:2px solid transparent;white-space:nowrap}
+.tabs a[aria-current]{color:var(--text);border-color:var(--text)}
+.hero{background:var(--night-2);color:var(--text);margin:0 -22px;padding:38px 22px 34px;border-radius:0 0 28px 28px}
+.hero h1{font-size:clamp(1.9rem,4.5vw,2.5rem);line-height:1.15;font-weight:700}
+.hero .sub{color:var(--soft);margin-top:6px;font-size:1.05rem}
+.hero .src{color:var(--softer);margin-top:10px;font-size:.85rem}
+main{max-width:820px;margin:0 auto;padding:0 22px 60px}
+.doc{padding-top:30px}
+.doc>p,.doc section p,.doc li{font-size:.97rem;color:var(--ink-soft)}
+.doc strong{color:var(--ink)}
+.doc>*+*{margin-top:16px}
+.doc section{margin-top:34px}
+.doc h2{font-size:1.18rem;font-weight:700;color:var(--ink);margin-bottom:10px}
+.doc section p+p,.doc section p+ul,.doc section ul+p,.doc section div+p{margin-top:10px}
+.doc ul{padding-left:20px}
+.doc li+li{margin-top:6px}
+.box{background:hsla(263,55%,42%,.06);border:1px solid hsla(263,55%,42%,.18);border-radius:16px;padding:14px 18px}
+.box p{font-size:.9rem}
+.doc>.box:not(.warn) p:first-child{color:var(--primary-ink);font-weight:700}
+.box p+p{margin-top:4px}
+.box.warn{background:#fff;border-color:var(--line)}
+.lead{font-size:1.05rem!important;color:var(--ink)!important}
+.contacts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.contact{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.contact>a{font-size:1rem}
+.contact p{font-size:.9rem!important;margin-top:4px}
+.contact .sla{color:var(--primary-ink)!important;font-weight:600}
+footer{background:var(--night);color:var(--softer);font-size:.85rem}
+.foot{max-width:820px;margin:0 auto;padding:30px 22px 34px}
+.foot nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin-bottom:18px}
+.foot nav a{color:var(--soft);text-decoration:none}
+.foot nav a:hover{color:var(--text)}
+.foot p+p{margin-top:2px}
+.foot .copy{margin-top:14px}
+@media(max-width:640px){.contacts{grid-template-columns:1fr}.bar .back{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="/"><span class="mark"><img src="/sali-logo.jpg" alt="" width="32" height="32"></span>Salí</a>
+    <div class="lang-toggle" role="group" aria-label="Language"><button data-lang="en" class="active">EN</button><button data-lang="es">ES</button></div>
+  </div>
+  <nav class="tabs" data-ui="nav"><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/security" aria-current="page">Security Policy</a><a href="/support">Support</a></nav>
+</header>
+<main>
+<article data-lang="en" lang="en">
+<div class="hero"><h1>Security Policy</h1><p class="src">This is the same text you'll find in the Salí app.</p></div>
+<div class="doc"><!--title:Security Policy-->
+<div class="box"><p>Salí Safety App</p><p>Last updated: December 11, 2026</p><p>Security contact: <a href="mailto:security@salicircles.com?subject=%5BSECURITY%20REPORT%5D">security@salicircles.com</a></p></div><p>Salí is a safety app, so the way we handle security is part of the product, not a footnote. This page explains in plain language how we protect your information, what we deliberately do not keep, and how to report a problem — whether that problem is a person or a bug.</p><section><h2>1. The threat we design against</h2><p>Most apps defend mainly against distant strangers. A safety app has to defend against something harder: someone who may already know you — an ex-partner, a former circle member, someone who once had your phone in their hand. Our security decisions are ranked by that reality, which is why blocking is mutual and total, why sharing always expires, and why we try to keep as little as possible in the first place.</p></section><section><h2>2. Data that deletes itself</h2><p>Circles are temporary by design. When a circle ends, the messages, photos, voice notes, locations and shared safe zones inside it are deleted by automated jobs — not on request, and not at our discretion. Direct messages disappear on their own timer. This is the core of our security posture: the safest data is the data nobody kept.</p><p>Your own personal items — your profile, your permanent safe zones, your emergency contacts — stay until you change or delete them.</p></section><section><h2>3. Who can see what</h2><p>Access is enforced by the database itself, on every single request, not by the app screen you happen to be looking at. Location and circle content are visible only to members of the circle you shared them with. Your private documents and identifying details stay private until an emergency alert needs them. Blocking is enforced in both directions: a blocked person cannot find you, see you, or contact you, and you no longer see them.</p></section><section><h2>4. How your files are stored</h2><p>Photos, voice notes and documents are kept in private storage and served through short-lived links that expire. They are not published at permanent public web addresses. When the content they belong to is deleted, the underlying files are queued for deletion too.</p></section><section><h2>5. Emergency features and honesty</h2><p>Salí alerts people — it does not dispatch emergency services. We will never imply otherwise. Calling emergency services is always an explicit action you take yourself, and the number is adjustable for the country you are in. We would rather tell you the truth about what the app can do than let you rely on something that will not happen.</p></section><section><h2>6. What leaves the app</h2><p>Salí has no tracking SDKs and no analytics company watching you. The only usage data we keep is an anonymous tally of events — no name, no account, no device attached — and it is deleted after 180 days.</p><p>Three things do go to an outside processor, and we would rather name them than let you assume: voice messages are sent to OpenAI to be transcribed into readable text, a message that trips our safety-keyword list has its text sent to OpenAI to rate how serious it looks, and what you type to Deeko, the in-app guide, is sent to OpenAI to write its replies. Nothing else is sent, none of it is used to train models, and ordinary conversation never leaves.</p></section><section><h2>7. Reporting abuse or a dangerous user</h2><p>If someone is harassing, stalking, threatening, impersonating or otherwise misusing Salí to get at another person, report them. Open their profile or tap their name in a circle, choose <strong>Report or request ban</strong>, pick a reason, and send it. You can block them in the same step, and you can ask that they be banned outright.</p><p>The person you report is never told that you reported them, and they can never see your report. We review every ban request. Reports may be retained after the related circle is gone, because they are a safety record rather than circle content.</p><p>You can also email <a href="mailto:abuse@salicircles.com?subject=%5BABUSE%20REPORT%5D">abuse@salicircles.com</a>. If someone is in immediate danger, contact your local emergency services first.</p></section><section><h2>8. Reporting a security vulnerability</h2><p>If you believe you have found a security flaw, please tell us before telling anyone else. Email <a href="mailto:security@salicircles.com?subject=%5BSECURITY%20REPORT%5D%20Vulnerability%20disclosure">security@salicircles.com</a> with enough detail to reproduce it. We will acknowledge your report, keep you updated, and we will not pursue legal action against researchers who investigate in good faith, avoid privacy violations and data destruction, and give us reasonable time to fix the issue.</p><p>Please do not test against other people's accounts or real emergency alerts.</p></section><section><h2>9. Your account</h2><p>Use a strong, unique password. A safety PIN protects your most sensitive items. If you think someone else has had access to your phone or your account, change your password immediately and review your circles, your friends and your blocked list.</p><p>You can delete your account at any time from Settings. Deletion removes your data and queues your stored files for removal.</p></section><section><h2>10. Backups and recovery</h2><p>We keep backups of the database so that an outage or accident cannot erase people's safety information. Backups are retained for a limited window and then aged out, which means a recently deleted item may persist in a backup for a short period before it is permanently gone. We think you should know that rather than be told deletion is instantaneous everywhere.</p></section><section><h2>11. Limits</h2><p>No system is perfectly secure, and we will not pretend otherwise. What we can promise is that we minimise what we hold, we scope who can reach it, we delete on a schedule rather than on a whim, and we will tell you promptly and plainly if something goes wrong.</p></section><p>Questions: <a href="mailto:security@salicircles.com?subject=%5BSECURITY%20REPORT%5D">security@salicircles.com</a> · Abuse: <a href="mailto:abuse@salicircles.com?subject=%5BABUSE%20REPORT%5D">abuse@salicircles.com</a> · Privacy: <a href="mailto:privacy@salicircles.com?subject=%5BPRIVACY%20REQUEST%5D">privacy@salicircles.com</a></p></div>
+</article>
+<article data-lang="es" lang="es" hidden>
+<div class="hero"><h1>Política de seguridad</h1><p class="src">Es el mismo texto que encontrarás en la app Salí.</p></div>
+<div class="doc"><!--title:Política de seguridad-->
+<div class="box"><p>Salí Safety App</p><p>Última actualización: 11 de diciembre de 2026</p><p>Contacto de seguridad: <a href="mailto:security@salicircles.com?subject=%5BSECURITY%20REPORT%5D">security@salicircles.com</a></p></div><p>Salí es una app de seguridad, así que la forma en que cuidamos la seguridad es parte del producto, no una nota al pie. Esta página explica en palabras sencillas cómo protegemos tu información, qué decidimos no guardar y cómo reportar un problema, ya sea una persona o un fallo.</p><section><h2>1. La amenaza contra la que diseñamos</h2><p>La mayoría de las apps se defienden sobre todo de desconocidos lejanos. Una app de seguridad tiene que defenderse de algo más difícil: alguien que quizá ya te conoce, como una expareja, un antiguo miembro de un Círculo o alguien que alguna vez tuvo tu teléfono en la mano. Nuestras decisiones de seguridad se ordenan según esa realidad, y por eso el bloqueo es mutuo y total, lo que compartes siempre caduca, y tratamos de guardar lo menos posible desde el principio.</p></section><section><h2>2. Datos que se borran solos</h2><p>Los Círculos son temporales por diseño. Cuando un Círculo termina, los mensajes, fotos, notas de voz, ubicaciones y zonas seguras compartidas que contiene se borran mediante procesos automáticos, no a petición ni a nuestro criterio. Los mensajes directos desaparecen con su propio temporizador. Esto es el centro de nuestra forma de entender la seguridad: los datos más seguros son los que nadie guardó.</p><p>Tus cosas personales (tu perfil, tus zonas seguras permanentes y tus contactos de emergencia) se quedan hasta que las cambies o las borres.</p></section><section><h2>3. Quién puede ver qué</h2><p>El acceso lo aplica la propia base de datos, en cada solicitud, no la pantalla de la App que estés mirando. La ubicación y el contenido de un Círculo solo los ven los miembros del Círculo con el que los compartiste. Tus documentos privados y tus datos identificativos siguen siendo privados hasta que una alerta de emergencia los necesite. El bloqueo se aplica en ambos sentidos: una persona bloqueada no puede encontrarte, verte ni contactarte, y tú dejas de verla.</p></section><section><h2>4. Cómo se guardan tus archivos</h2><p>Las fotos, notas de voz y documentos se guardan en un almacenamiento privado y se muestran mediante enlaces temporales que caducan. No se publican en direcciones web públicas permanentes. Cuando se borra el contenido al que pertenecen, los archivos también se ponen en cola para borrarse.</p></section><section><h2>5. Funciones de emergencia y honestidad</h2><p>Salí avisa a personas; no envía servicios de emergencia. Nunca daremos a entender lo contrario. Llamar a los servicios de emergencia siempre es algo que haces tú mismo de forma explícita, y el número se puede ajustar según el país en el que estés. Preferimos decirte la verdad sobre lo que la App puede hacer antes que dejar que confíes en algo que no va a pasar.</p></section><section><h2>6. Qué sale de la App</h2><p>Salí no tiene SDK de rastreo ni ninguna empresa de analítica observándote. Los únicos datos de uso que guardamos son un recuento anónimo de eventos (sin nombre, sin cuenta y sin dispositivo asociado), y se borra a los 180 días.</p><p>Hay tres cosas que sí van a un proveedor externo, y preferimos nombrarlas antes que dejar que lo supongas: los mensajes de voz se envían a OpenAI para convertirlos en texto legible, un mensaje que activa nuestra lista de palabras de seguridad envía su texto a OpenAI para valorar qué tan grave parece, y lo que le escribes a Deeko, la guía de la App, se envía a OpenAI para redactar sus respuestas. No se envía nada más, nada de esto se usa para entrenar modelos, y las conversaciones normales nunca salen de la App.</p></section><section><h2>7. Cómo reportar abuso o a un usuario peligroso</h2><p>Si alguien está acosando, vigilando, amenazando, suplantando a otra persona o usando Salí de cualquier otra forma para hacerle daño a alguien, repórtalo. Abre su perfil o toca su nombre en un Círculo, elige <strong>Reportar o pedir expulsión</strong>, selecciona un motivo y envíalo. Puedes bloquearlo en el mismo paso, y puedes pedir que se le expulse por completo.</p><p>A la persona que reportas nunca se le dice que la reportaste, y nunca puede ver tu reporte. Revisamos cada solicitud de expulsión. Los reportes pueden conservarse después de que el Círculo relacionado ya no exista, porque son un registro de seguridad y no contenido del Círculo.</p><p>También puedes escribir a <a href="mailto:abuse@salicircles.com?subject=%5BABUSE%20REPORT%5D">abuse@salicircles.com</a>. Si alguien está en peligro inmediato, comunícate primero con los servicios de emergencia de tu zona.</p></section><section><h2>8. Cómo reportar una vulnerabilidad de seguridad</h2><p>Si crees que encontraste una falla de seguridad, por favor avísanos antes de contárselo a nadie más. Escribe a <a href="mailto:security@salicircles.com?subject=%5BSECURITY%20REPORT%5D%20Vulnerability%20disclosure">security@salicircles.com</a> con suficientes detalles para reproducirla. Confirmaremos que recibimos tu reporte, te mantendremos al tanto y no emprenderemos acciones legales contra investigadores que investiguen de buena fe, eviten violar la privacidad y destruir datos, y nos den un tiempo razonable para corregir el problema.</p><p>Por favor, no hagas pruebas con cuentas de otras personas ni con alertas de emergencia reales.</p></section><section><h2>9. Tu cuenta</h2><p>Usa una contraseña fuerte y única. Un PIN de seguridad protege tus datos más sensibles. Si crees que otra persona tuvo acceso a tu teléfono o a tu cuenta, cambia tu contraseña de inmediato y revisa tus Círculos, tus amigos y tu lista de usuarios bloqueados.</p><p>Puedes eliminar tu cuenta en cualquier momento desde Configuración. Al eliminarla se borran tus datos y tus archivos guardados se ponen en cola para eliminarse.</p></section><section><h2>10. Copias de seguridad y recuperación</h2><p>Guardamos copias de seguridad de la base de datos para que una caída o un accidente no pueda borrar la información de seguridad de las personas. Las copias de seguridad se conservan durante un periodo limitado y luego se descartan, lo que significa que algo borrado recientemente puede seguir en una copia de seguridad por poco tiempo antes de desaparecer para siempre. Creemos que debes saberlo, en lugar de que te digan que el borrado es instantáneo en todas partes.</p></section><section><h2>11. Límites</h2><p>Ningún sistema es perfectamente seguro, y no vamos a fingir lo contrario. Lo que sí podemos prometer es que reducimos al mínimo lo que guardamos, limitamos quién puede acceder a ello, borramos según un calendario y no por capricho, y te avisaremos pronto y con claridad si algo sale mal.</p></section><p>Preguntas: <a href="mailto:security@salicircles.com?subject=%5BSECURITY%20REPORT%5D">security@salicircles.com</a> · Abuso: <a href="mailto:abuse@salicircles.com?subject=%5BABUSE%20REPORT%5D">abuse@salicircles.com</a> · Privacidad: <a href="mailto:privacy@salicircles.com?subject=%5BPRIVACY%20REQUEST%5D">privacy@salicircles.com</a></p></div>
+</article>
+</main>
+<footer>
+  <div class="foot">
+    <nav data-ui="footnav"><a href="/" data-ui-k="home">Home</a><a href="/privacy">Privacy Policy</a><a href="/terms">Terms of Service</a><a href="/security" aria-current="page">Security Policy</a><a href="/support">Support</a><a href="https://play.google.com/store/apps/details?id=com.salicircles.app" target="_blank" rel="noopener">Google Play</a><a href="https://app.salicircles.com" data-ui-k="web">Web app</a></nav>
+    <p>Salí is not an emergency service. In an emergency dial 911, or call/text 988 for crisis support.</p>
+    <p>Salí no es un servicio de emergencia. En una emergencia marca al 911, o llama/envía un mensaje al 988.</p>
+    <p class="copy">© <span id="y"></span> Salí Circles. <span data-ui-k="rights">All rights reserved.</span></p>
+  </div>
+</footer>
+<script>
+const UI={"en":{"home":"Home","privacy":"Privacy Policy","terms":"Terms of Service","security":"Security Policy","support":"Support","back":"← Back to home","rights":"All rights reserved.","web":"Web app","source":"This is the same text you'll find in the Salí app."},"es":{"home":"Inicio","privacy":"Política de privacidad","terms":"Términos de servicio","security":"Política de seguridad","support":"Ayuda","back":"← Volver al inicio","rights":"Todos los derechos reservados.","web":"App web","source":"Es el mismo texto que encontrarás en la app Salí."}};
+const TITLES={"en":"Security Policy","es":"Política de seguridad"};
+const NAVS={en:"<a href=\"/privacy\">Privacy Policy</a><a href=\"/terms\">Terms of Service</a><a href=\"/security\" aria-current=\"page\">Security Policy</a><a href=\"/support\">Support</a>",es:"<a href=\"/privacy\">Política de privacidad</a><a href=\"/terms\">Términos de servicio</a><a href=\"/security\" aria-current=\"page\">Política de seguridad</a><a href=\"/support\">Ayuda</a>"};
+function setLang(l){
+  if(!UI[l])return;document.documentElement.lang=l;
+  document.querySelectorAll("article[data-lang]").forEach(a=>a.hidden=a.dataset.lang!==l);
+  document.querySelectorAll(".lang-toggle button").forEach(b=>b.classList.toggle("active",b.dataset.lang===l));
+  document.querySelector('[data-ui="nav"]').innerHTML=NAVS[l];
+  const fn=document.querySelector('[data-ui="footnav"]');
+  fn.querySelectorAll('a[href^="/"]:not([data-ui-k])').forEach(a=>a.remove());
+  fn.querySelector('[data-ui-k="home"]').insertAdjacentHTML("afterend",NAVS[l]);
+  document.querySelectorAll("[data-ui-k]").forEach(e=>{const k=e.dataset.uiK;if(UI[l][k])e.textContent=UI[l][k];});
+  document.title=TITLES[l]+" — Salí";
+  try{localStorage.setItem("sali_site_lang",l);}catch(e){}
+}
+document.querySelectorAll(".lang-toggle button").forEach(b=>b.addEventListener("click",()=>setLang(b.dataset.lang)));
+document.getElementById("y").textContent=new Date().getFullYear();
+(function(){let l="en";try{const s=localStorage.getItem("sali_site_lang");if(s&&UI[s])l=s;else if(/^es\b/i.test(navigator.language||""))l="es";}catch(e){}setLang(l);})();
+</script>
+</body>
+</html>
